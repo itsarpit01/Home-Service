@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard - Home Services</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <div class="logo">
+    <a href="index.html">
+        <img src="images/logo.png" alt="HomeServices" style="height: 40px; width: auto;">
+    </a>
+</div>
+            <button class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="providers.html">Providers</a>
+                <a href="pricing.html">Pricing</a>
+                <a href="blog.html">Blog</a>
+                <a href="contact.html">Contact</a>
+                <a href="dashboard.html">Dashboard</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Dashboard Hero -->
+    <section style="background: linear-gradient(135deg, var(--secondary-color), var(--primary-color)); color: white; padding: var(--spacing-2xl) 0;">
+        <div class="container">
+            <div class="grid grid-2" style="align-items: center; gap: var(--spacing-2xl);">
+                <div>
+                    <h1 style="color: white; margin-bottom: var(--spacing-md);">Welcome back, Arjun!</h1>
+                    <p style="font-size: 1.1rem; color: rgba(255, 255, 255, 0.9);">Member since January 2025 • 12 completed bookings</p>
+                </div>
+                <div style="text-align: right;">
+                    <div style="width: 100px; height: 100px; background: white; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 3rem;">👤</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dashboard Content -->
+    <section>
+        <div class="container">
+            <div class="grid grid-4" style="margin-bottom: var(--spacing-2xl); gap: var(--spacing-lg);">
+                <div style="background: var(--light-color); padding: var(--spacing-lg); border-radius: 8px; text-align: center; border-top: 4px solid var(--primary-color);">
+                    <p style="font-size: 0.9rem; color: #666; margin-bottom: var(--spacing-sm);">Upcoming Bookings</p>
+                    <h3 style="margin: 0; color: var(--primary-color);">2</h3>
+                </div>
+                <div style="background: var(--light-color); padding: var(--spacing-lg); border-radius: 8px; text-align: center; border-top: 4px solid var(--secondary-color);">
+                    <p style="font-size: 0.9rem; color: #666; margin-bottom: var(--spacing-sm);">Total Spent</p>
+                    <h3 style="margin: 0; color: var(--secondary-color);">Rs1,250</h3>
+                </div>
+                <div style="background: var(--light-color); padding: var(--spacing-lg); border-radius: 8px; text-align: center; border-top: 4px solid var(--accent-color);">
+                    <p style="font-size: 0.9rem; color: #666; margin-bottom: var(--spacing-sm);">Saved Addresses</p>
+                    <h3 style="margin: 0; color: var(--accent-color);">3</h3>
+                </div>
+                <div style="background: var(--light-color); padding: var(--spacing-lg); border-radius: 8px; text-align: center; border-top: 4px solid #27AE60;">
+                    <p style="font-size: 0.9rem; color: #666; margin-bottom: var(--spacing-sm);">Favorite Providers</p>
+                    <h3 style="margin: 0; color: #27AE60;">5</h3>
+                </div>
+            </div>
+
+            <!-- Tab Navigation -->
+            <div style="display: flex; gap: var(--spacing-lg); margin-bottom: var(--spacing-lg); border-bottom: 2px solid var(--border-color); overflow-x: auto;">
+                <button class="tab-button active" data-tab="profile" style="padding: var(--spacing-lg); background: none; border: none; cursor: pointer; font-weight: 600; color: var(--primary-color); border-bottom: 3px solid var(--primary-color); margin-bottom: -2px;">👤 Profile</button>
+                <button class="tab-button" data-tab="upcoming" style="padding: var(--spacing-lg); background: none; border: none; cursor: pointer; font-weight: 600; color: #999; border-bottom: 3px solid transparent;">📅 Upcoming Bookings</button>
+                <button class="tab-button" data-tab="history" style="padding: var(--spacing-lg); background: none; border: none; cursor: pointer; font-weight: 600; color: #999; border-bottom: 3px solid transparent;">📋 Booking History</button>
+                <button class="tab-button" data-tab="addresses" style="padding: var(--spacing-lg); background: none; border: none; cursor: pointer; font-weight: 600; color: #999; border-bottom: 3px solid transparent;">📍 Addresses</button>
+                <button class="tab-button" data-tab="favorites" style="padding: var(--spacing-lg); background: none; border: none; cursor: pointer; font-weight: 600; color: #999; border-bottom: 3px solid transparent;">⭐ Favorites</button>
+                <button class="tab-button" data-tab="notifications" style="padding: var(--spacing-lg); background: none; border: none; cursor: pointer; font-weight: 600; color: #999; border-bottom: 3px solid transparent;">🔔 Notifications</button>
+                <button class="tab-button" data-tab="settings" style="padding: var(--spacing-lg); background: none; border: none; cursor: pointer; font-weight: 600; color: #999; border-bottom: 3px solid transparent;">⚙️ Settings</button>
+            </div>
+
+            <!-- Profile Tab -->
+            <div id="profile" class="tab-content">
+                <div class="grid grid-2" style="gap: var(--spacing-2xl);">
+                    <div>
+                        <h3 style="margin-bottom: var(--spacing-lg);">Profile Information</h3>
+                        <div style="background: var(--light-color); padding: var(--spacing-lg); border-radius: 8px; margin-bottom: var(--spacing-lg);">
+                            <div style="display: flex; align-items: center; gap: var(--spacing-lg); margin-bottom: var(--spacing-lg);">
+                                <div style="width: 80px; height: 80px; background: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem;">👤</div>
+                                <div>
+                                    <h5 style="margin: 0 0 var(--spacing-sm) 0;">Arjun Patel</h5>
+                                    <p style="color: #666; margin: 0;">arjun.patel@email.com</p>
+                                    <a href="#" class="btn btn-sm btn-primary" style="margin-top: var(--spacing-sm);">Change Photo</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <h5 style="margin-bottom: var(--spacing-md);">Personal Details</h5>
+                        <div style="background: white; padding: var(--spacing-lg); border-radius: 8px; margin-bottom: var(--spacing-lg);">
+                            <div style="margin-bottom: var(--spacing-lg);">
+                                <label style="display: block; font-weight: 600; margin-bottom: var(--spacing-sm);">Full Name</label>
+                                <input type="text" value="Arjun Patel" style="width: 100%; padding: var(--spacing-sm); border: 1px solid var(--border-color); border-radius: 4px;">
+                            </div>
+                            <div style="margin-bottom: var(--spacing-lg);">
+                                <label style="display: block; font-weight: 600; margin-bottom: var(--spacing-sm);">Email</label>
+                                <input type="email" value="arjun.patel@email.com" style="width: 100%; padding: var(--spacing-sm); border: 1px solid var(--border-color); border-radius: 4px;">
+                            </div>
+                            <div>
+                                <label style="display: block; font-weight: 600; margin-bottom: var(--spacing-sm);">Phone</label>
+                                <input type="tel" value="(555) 123-4567" style="width: 100%; padding: var(--spacing-sm); border: 1px solid var(--border-color); border-radius: 4px;">
+                            </div>
+                        </div>
+
+                        <button class="btn btn-primary" style="width: 100%; margin-bottom: var(--spacing-lg);">Save Changes</button>
+                    </div>
+
+                    <div>
+                        <h3 style="margin-bottom: var(--spacing-lg);">Account Stats</h3>
+                        
+                        <div style="background: var(--light-color); padding: var(--spacing-lg); border-radius: 8px; margin-bottom: var(--spacing-lg);">
+                            <div style="margin-bottom: var(--spacing-lg);">
+                                <p style="color: #666; margin-bottom: var(--spacing-sm);">Member Since</p>
+                                <p style="font-size: 1.2rem; font-weight: 600; margin: 0;">January 15, 2024</p>
+                            </div>
+                            <div style="margin-bottom: var(--spacing-lg);">
+                                <p style="color: #666; margin-bottom: var(--spacing-sm);">Total Bookings</p>
+                                <p style="font-size: 1.2rem; font-weight: 600; margin: 0;">12</p>
+                            </div>
+                            <div>
+                                <p style="color: #666; margin-bottom: var(--spacing-sm);">Average Rating</p>
+                                <div style="display: flex; align-items: center; gap: var(--spacing-sm);">
+                                    <span style="font-size: 1.2rem; font-weight: 600;">4.8</span>
+                                    <span style="color: var(--accent-color);">★★★★★</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <h5 style="margin-bottom: var(--spacing-md);">Security</h5>
+                        <div style="background: white; padding: var(--spacing-lg); border-radius: 8px;">
+                            <p style="margin-bottom: var(--spacing-lg); color: #666;">Password</p>
+                            <button class="btn btn-outline" style="width: 100%; margin-bottom: var(--spacing-lg);">Change Password</button>
+                            
+                            <p style="margin-bottom: var(--spacing-lg); color: #666;">Two-Factor Authentication</p>
+                            <button class="btn btn-outline" style="width: 100%;">Enable 2FA</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Upcoming Bookings Tab -->
+            <div id="upcoming" class="tab-content" style="display: none;">
+                <h3 style="margin-bottom: var(--spacing-lg);">Upcoming Bookings</h3>
+                <div class="grid grid-2" style="gap: var(--spacing-lg);">
+                    <div class="card">
+                        <div class="card-body">
+                            <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: var(--spacing-md);">
+                                <div>
+                                    <h5 style="margin: 0 0 var(--spacing-sm) 0;">Plumbing Service</h5>
+                                    <p style="color: #666; margin: 0;">Fix leaky kitchen faucet</p>
+                                </div>
+                                <span class="badge badge-primary">Confirmed</span>
+                            </div>
+                            <hr style="border: none; border-top: 1px solid var(--border-color); margin: var(--spacing-md) 0;">
+                            <div style="margin-bottom: var(--spacing-sm);">
+                                <p style="font-size: 0.85rem; color: #666; margin-bottom: var(--spacing-xs);">📅 March 25, 2026</p>
+                                <p style="font-size: 0.85rem; color: #666; margin-bottom: var(--spacing-xs);">⏰ 2:00 PM - 3:30 PM</p>
+                                <p style="font-size: 0.85rem; color: #666;">👨‍🔧 Rakesh's Plumbing (4.9★)</p>
+                            </div>
+                            <div style="display: flex; gap: var(--spacing-md);">
+                                <button class="btn btn-sm btn-outline" style="flex: 1;">Reschedule</button>
+                                <button class="btn btn-sm btn-outline" style="flex: 1;">Cancel</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-body">
+                            <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: var(--spacing-md);">
+                                <div>
+                                    <h5 style="margin: 0 0 var(--spacing-sm) 0;">Electrical Inspection</h5>
+                                    <p style="color: #666; margin: 0;">Annual home inspection</p>
+                                </div>
+                                <span class="badge badge-primary">Confirmed</span>
+                            </div>
+                            <hr style="border: none; border-top: 1px solid var(--border-color); margin: var(--spacing-md) 0;">
+                            <div style="margin-bottom: var(--spacing-sm);">
+                                <p style="font-size: 0.85rem; color: #666; margin-bottom: var(--spacing-xs);">📅 March 28, 2026</p>
+                                <p style="font-size: 0.85rem; color: #666; margin-bottom: var(--spacing-xs);">⏰ 10:00 AM - 11:30 AM</p>
+                                <p style="font-size: 0.85rem; color: #666;">⚡ Elite Electrical (4.8★)</p>
+                            </div>
+                            <div style="display: flex; gap: var(--spacing-md);">
+                                <button class="btn btn-sm btn-outline" style="flex: 1;">Reschedule</button>
+                                <button class="btn btn-sm btn-outline" style="flex: 1;">Cancel</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Booking History Tab -->
+            <div id="history" class="tab-content" style="display: none;">
+                <h3 style="margin-bottom: var(--spacing-lg);">Booking History</h3>
+                <div style="background: white; border-radius: 8px; overflow: hidden;">
+                    <div style="padding: var(--spacing-lg); border-bottom: 1px solid var(--border-color); display: flex; justify-content: space-between; align-items: center;">
+                        <div>
+                            <h5 style="margin: 0 0 var(--spacing-sm) 0;">Deep House Cleaning</h5>
+                            <p style="color: #666; margin: 0;">Completed by Fresh Start Cleaning</p>
+                        </div>
+                        <div style="text-align: right;">
+                            <p style="margin: 0 0 var(--spacing-sm) 0; font-weight: 600;">$350</p>
+                            <span class="badge badge-success">Completed</span>
+                        </div>
+                    </div>
+                    <div style="padding: var(--spacing-lg); border-bottom: 1px solid var(--border-color); display: flex; justify-content: space-between; align-items: center;">
+                        <div>
+                            <h5 style="margin: 0 0 var(--spacing-sm) 0;">Interior Painting</h5>
+                            <p style="color: #666; margin: 0;">Completed by Pro Painters Inc</p>
+                        </div>
+                        <div style="text-align: right;">
+                            <p style="margin: 0 0 var(--spacing-sm) 0; font-weight: 600;">$500</p>
+                            <span class="badge badge-success">Completed</span>
+                        </div>
+                    </div>
+                    <div style="padding: var(--spacing-lg); display: flex; justify-content: space-between; align-items: center;">
+                        <div>
+                            <h5 style="margin: 0 0 var(--spacing-sm) 0;">Carpet Cleaning</h5>
+                            <p style="color: #666; margin: 0;">Completed by Fresh Start Cleaning</p>
+                        </div>
+                        <div style="text-align: right;">
+                            <p style="margin: 0 0 var(--spacing-sm) 0; font-weight: 600;">$150</p>
+                            <span class="badge badge-success">Completed</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Saved Addresses Tab -->
+            <div id="addresses" class="tab-content" style="display: none;">
+                <h3 style="margin-bottom: var(--spacing-lg);">Saved Addresses</h3>
+                <div class="grid grid-3" style="gap: var(--spacing-lg); margin-bottom: var(--spacing-lg);">
+                    <div class="card">
+                        <div class="card-body">
+                            <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: var(--spacing-md);">
+                                <h5 style="margin: 0;">Home</h5>
+                                <span class="badge badge-primary">Default</span>
+                            </div>
+                            <p style="margin: 0 0 var(--spacing-sm) 0; color: #666;">123 Main Street</p>
+                            <p style="margin: 0 0 var(--spacing-lg) 0; color: #666;">San Francisco, CA 94102</p>
+                            <div style="display: flex; gap: var(--spacing-md);">
+                                <button class="btn btn-sm btn-outline" style="flex: 1;">Edit</button>
+                                <button class="btn btn-sm btn-outline" style="flex: 1;">Delete</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 style="margin: 0 0 var(--spacing-md) 0;">Office</h5>
+                            <p style="margin: 0 0 var(--spacing-sm) 0; color: #666;">456 Business Ave</p>
+                            <p style="margin: 0 0 var(--spacing-lg) 0; color: #666;">San Francisco, CA 94103</p>
+                            <div style="display: flex; gap: var(--spacing-md);">
+                                <button class="btn btn-sm btn-outline" style="flex: 1;">Edit</button>
+                                <button class="btn btn-sm btn-outline" style="flex: 1;">Delete</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 style="margin: 0 0 var(--spacing-md) 0;">Vacation Home</h5>
+                            <p style="margin: 0 0 var(--spacing-sm) 0; color: #666;">789 Beach Road</p>
+                            <p style="margin: 0 0 var(--spacing-lg) 0; color: #666;">Monterey, CA 93940</p>
+                            <div style="display: flex; gap: var(--spacing-md);">
+                                <button class="btn btn-sm btn-outline" style="flex: 1;">Edit</button>
+                                <button class="btn btn-sm btn-outline" style="flex: 1;">Delete</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="btn btn-primary">+ Add New Address</button>
+            </div>
+
+            <!-- Favorite Providers Tab -->
+            <div id="favorites" class="tab-content" style="display: none;">
+                <h3 style="margin-bottom: var(--spacing-lg);">Favorite Service Providers</h3>
+                <div class="grid grid-3" style="gap: var(--spacing-lg);">
+                    <div class="card">
+                        <img src="images/rakesh-kumar.jpg" alt="Provider" class="card-img">
+                        <div class="card-body">
+                            <h5 style="margin: 0 0 var(--spacing-xs) 0;">Rakesh Kumar</h5>
+                            <div style="display: flex; gap: var(--spacing-sm); margin-bottom: var(--spacing-md);">
+                                <span style="color: var(--accent-color);">★★★★★</span>
+                                <span style="color: #999;">4.9 (48 reviews)</span>
+                            </div>
+                            <p style="color: #666; margin: 0 0 var(--spacing-sm) 0; font-size: 0.9rem;">Plumbing Specialist</p>
+                            <div style="display: flex; gap: var(--spacing-sm);">
+                                <button class="btn btn-sm btn-primary" style="flex: 1;">Book</button>
+                                <button class="btn btn-sm btn-outline" style="flex: 1;">Remove</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=300&h=300&fit=crop" alt="Provider" class="card-img">
+                        <div class="card-body">
+                            <h5 style="margin: 0 0 var(--spacing-xs) 0;">Priya Verma</h5>
+                            <div style="display: flex; gap: var(--spacing-sm); margin-bottom: var(--spacing-md);">
+                                <span style="color: var(--accent-color);">★★★★★</span>
+                                <span style="color: #999;">4.8 (102 reviews)</span>
+                            </div>
+                            <p style="color: #666; margin: 0 0 var(--spacing-sm) 0; font-size: 0.9rem;">House Cleaning</p>
+                            <div style="display: flex; gap: var(--spacing-sm);">
+                                <button class="btn btn-sm btn-primary" style="flex: 1;">Book</button>
+                                <button class="btn btn-sm btn-outline" style="flex: 1;">Remove</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <img src="images/sourav-singh.jpg" alt="Provider" class="card-img">
+                        <div class="card-body">
+                            <h5 style="margin: 0 0 var(--spacing-xs) 0;">Sourav Singh</h5>
+                            <div style="display: flex; gap: var(--spacing-sm); margin-bottom: var(--spacing-md);">
+                                <span style="color: var(--accent-color);">★★★★★</span>
+                                <span style="color: #999;">4.8 (65 reviews)</span>
+                            </div>
+                            <p style="color: #666; margin: 0 0 var(--spacing-sm) 0; font-size: 0.9rem;">Electrical Services</p>
+                            <div style="display: flex; gap: var(--spacing-sm);">
+                                <button class="btn btn-sm btn-primary" style="flex: 1;">Book</button>
+                                <button class="btn btn-sm btn-outline" style="flex: 1;">Remove</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Notifications Tab -->
+            <div id="notifications" class="tab-content" style="display: none;">
+                <h3 style="margin-bottom: var(--spacing-lg);">Notifications</h3>
+                <div style="background: white; border-radius: 8px; overflow: hidden;">
+                    <div style="padding: var(--spacing-lg); border-bottom: 1px solid var(--border-color); display: flex; justify-content: space-between; align-items: start;">
+                        <div>
+                            <h5 style="margin: 0 0 var(--spacing-xs) 0;">Booking Confirmation</h5>
+                            <p style="margin: 0; color: #666; font-size: 0.9rem;">Your plumbing service is confirmed for March 25</p>
+                            <p style="margin: 0; color: #999; font-size: 0.85rem;">2 hours ago</p>
+                        </div>
+                        <span class="badge badge-primary">New</span>
+                    </div>
+                    <div style="padding: var(--spacing-lg); border-bottom: 1px solid var(--border-color); display: flex; justify-content: space-between; align-items: start;">
+                        <div>
+                            <h5 style="margin: 0 0 var(--spacing-xs) 0;">Service Reminder</h5>
+                            <p style="margin: 0; color: #666; font-size: 0.9rem;">Your cleaning service is scheduled for tomorrow at 10 AM</p>
+                            <p style="margin: 0; color: #999; font-size: 0.85rem;">Yesterday</p>
+                        </div>
+                        <span class="badge" style="background: #e0e0e0; color: #333;">Read</span>
+                    </div>
+                    <div style="padding: var(--spacing-lg); display: flex; justify-content: space-between; align-items: start;">
+                        <div>
+                            <h5 style="margin: 0 0 var(--spacing-xs) 0;">Special Offer</h5>
+                            <p style="margin: 0; color: #666; font-size: 0.9rem;">Get 20% off your next booking with code SAVE20</p>
+                            <p style="margin: 0; color: #999; font-size: 0.85rem;">3 days ago</p>
+                        </div>
+                        <span class="badge" style="background: #e0e0e0; color: #333;">Read</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Settings Tab -->
+            <div id="settings" class="tab-content" style="display: none;">
+                <h3 style="margin-bottom: var(--spacing-lg);">Account Settings</h3>
+                <div class="grid grid-2" style="gap: var(--spacing-2xl);">
+                    <div>
+                        <h5 style="margin-bottom: var(--spacing-lg);">Preferences</h5>
+                        <div style="background: white; padding: var(--spacing-lg); border-radius: 8px;">
+                            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--spacing-lg); padding-bottom: var(--spacing-lg); border-bottom: 1px solid var(--border-color);">
+                                <label style="font-weight: 600;">Email Notifications</label>
+                                <input type="checkbox" checked style="width: 20px; height: 20px; cursor: pointer;">
+                            </div>
+                            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--spacing-lg); padding-bottom: var(--spacing-lg); border-bottom: 1px solid var(--border-color);">
+                                <label style="font-weight: 600;">SMS Notifications</label>
+                                <input type="checkbox" checked style="width: 20px; height: 20px; cursor: pointer;">
+                            </div>
+                            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--spacing-lg); padding-bottom: var(--spacing-lg); border-bottom: 1px solid var(--border-color);">
+                                <label style="font-weight: 600;">Marketing Emails</label>
+                                <input type="checkbox" style="width: 20px; height: 20px; cursor: pointer;">
+                            </div>
+                            <div style="display: flex; justify-content: space-between; align-items: center;">
+                                <label style="font-weight: 600;">Newsletter</label>
+                                <input type="checkbox" checked style="width: 20px; height: 20px; cursor: pointer;">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h5 style="margin-bottom: var(--spacing-lg);">Privacy & Security</h5>
+                        <div style="background: white; padding: var(--spacing-lg); border-radius: 8px;">
+                            <button class="btn btn-outline" style="width: 100%; margin-bottom: var(--spacing-lg); text-align: left;">🔒 Privacy Policy</button>
+                            <button class="btn btn-outline" style="width: 100%; margin-bottom: var(--spacing-lg); text-align: left;">📋 Terms & Conditions</button>
+                            <button class="btn btn-outline" style="width: 100%; margin-bottom: var(--spacing-lg); text-align: left;">📥 Download My Data</button>
+                            <button class="btn btn-outline" style="width: 100%; text-align: left; color: #d32f2f;">🗑️ Delete Account</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Actions -->
+    <section style="background: var(--light-color);">
+        <div class="container" style="text-align: center;">
+            <h3 style="margin-bottom: var(--spacing-lg);">Quick Actions</h3>
+            <div style="display: flex; gap: var(--spacing-lg); justify-content: center; flex-wrap: wrap;">
+                <a href="booking.html" class="btn btn-primary">📅 Book a Service</a>
+                <a href="providers.html" class="btn btn-outline">👥 Browse Providers</a>
+                <a href="services.html" class="btn btn-outline">🔧 View Services</a>
+                <a href="contact.html" class="btn btn-outline">📞 Contact Support</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div>
+                <h4>About Us</h4>
+                <p>Home Services is your trusted platform for connecting with verified home service professionals.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <a href="services.html">Services</a>
+                <a href="providers.html">Providers</a>
+                <a href="pricing.html">Pricing</a>
+                <a href="blog.html">Blog</a>
+            </div>
+            <div>
+                <h4>Support</h4>
+                <a href="faq.html">FAQ</a>
+                <a href="contact.html">Contact</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+            </div>
+            <div>
+                <h4>Follow Us</h4>
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+                <a href="#">Instagram</a>
+                <a href="#">LinkedIn</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Home Services. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Chatbot -->
+    <div class="chatbot-container">
+        <button class="chatbot-button" title="Open Chat">💬</button>
+        <div class="chatbot-window">
+            <div class="chatbot-header">
+                <h5 style="margin: 0;">Chat Support</h5>
+                <button class="chatbot-close">✕</button>
+            </div>
+            <div class="chatbot-messages"></div>
+            <div class="chatbot-input-area">
+                <input type="text" class="chatbot-input" placeholder="Type your message...">
+                <button class="chatbot-send">➤</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="js/chatbot.js"></script>
+    <script>
+        // Tab functionality
+        document.querySelectorAll('.tab-button').forEach(button => {
+            button.addEventListener('click', function() {
+                const tabName = this.dataset.tab;
+                
+                // Hide all tabs
+                document.querySelectorAll('.tab-content').forEach(tab => {
+                    tab.style.display = 'none';
+                });
+                
+                // Remove active class from all buttons
+                document.querySelectorAll('.tab-button').forEach(btn => {
+                    btn.style.color = '#999';
+                    btn.style.borderBottomColor = 'transparent';
+                });
+                
+                // Show selected tab
+                document.getElementById(tabName).style.display = 'block';
+                
+                // Add active class to clicked button
+                this.style.color = 'var(--primary-color)';
+                this.style.borderBottomColor = 'var(--primary-color)';
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Home Services Tips & Advice</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <div class="logo">
+    <a href="index.html">
+        <img src="images/logo.png" alt="HomeServices" style="height: 40px; width: auto;">
+    </a>
+</div>
+            <button class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="providers.html">Providers</a>
+                <a href="pricing.html">Pricing</a>
+                <a href="blog.html">Blog</a>
+                <a href="contact.html">Contact</a>
+                <a href="dashboard.html">Dashboard</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Home Services Blog</h1>
+            <p>Tips, advice, and insights for maintaining your home</p>
+        </div>
+    </section>
+
+    <!-- Featured Article -->
+    <section>
+        <div class="container">
+            <div class="card" style="overflow: hidden;">
+                <div class="grid grid-2" style="gap: 0;">
+                    <img src="images/Blog.png" alt="Featured" class="card-img" style="height: 100%; object-fit: cover;">
+                    <div class="card-body" style="padding: var(--spacing-2xl);">
+                        <span class="badge badge-primary" style="margin-bottom: var(--spacing-md);">FEATURED</span>
+                        <h2 style="margin-bottom: var(--spacing-md);">How to Prevent Common Plumbing Issues</h2>
+                        <p style="color: #666; margin-bottom: var(--spacing-lg);">Learn expert tips on maintaining your plumbing system and preventing costly repairs. A comprehensive guide to home plumbing maintenance.</p>
+                        <div style="display: flex; gap: var(--spacing-lg); align-items: center; color: #999; font-size: 0.9rem; margin-bottom: var(--spacing-lg);">
+                            <span>By Rakesh Kumar | March 15, 2026</span>
+                            <span>5 min read</span>
+                        </div>
+                        <a href="#" class="btn btn-primary">Read Article</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Categories -->
+    <section style="background: var(--light-color);">
+        <div class="container">
+            <div style="margin-bottom: var(--spacing-lg);">
+                <label style="font-weight: 600; display: block; margin-bottom: var(--spacing-sm);">Filter by Category</label>
+                <div style="display: flex; gap: var(--spacing-md); flex-wrap: wrap;">
+                    <button class="blog-filter active" data-category="all">All Categories</button>
+                    <button class="blog-filter" data-category="maintenance">Maintenance</button>
+                    <button class="blog-filter" data-category="repair">Repairs</button>
+                    <button class="blog-filter" data-category="tips">Tips & Tricks</button>
+                    <button class="blog-filter" data-category="diy">DIY Guides</button>
+                    <button class="blog-filter" data-category="news">News</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Grid -->
+    <section>
+        <div class="container">
+            <div class="grid grid-3" id="blogGrid">
+                <div class="blog-post" data-category="maintenance">
+                    <img src="images/cecklist.png" alt="Blog" class="card-img">
+                    <div class="card-body">
+                        <span class="badge badge-secondary" style="margin-bottom: var(--spacing-md);">Maintenance</span>
+                        <h5 class="card-title">Spring Home Maintenance Checklist</h5>
+                        <p class="card-text">Prepare your home for spring with this comprehensive maintenance checklist. Don't miss these important tasks!</p>
+                        <div style="display: flex; justify-content: space-between; align-items: center; color: #999; font-size: 0.9rem;">
+                            <span>March 10, 2026</span>
+                            <span>4 min read</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="blog-post" data-category="tips">
+                    <img src="images/Save.png" alt="Blog" class="card-img">
+                    <div class="card-body">
+                        <span class="badge badge-primary" style="margin-bottom: var(--spacing-md);">Tips & Tricks</span>
+                        <h5 class="card-title">5 Easy Ways to Save on Energy Bills</h5>
+                        <p class="card-text">Simple tips and tricks to reduce your energy consumption and lower your monthly utility bills.</p>
+                        <div style="display: flex; justify-content: space-between; align-items: center; color: #999; font-size: 0.9rem;">
+                            <span>March 8, 2026</span>
+                            <span>3 min read</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="blog-post" data-category="repair">
+                    <img src="images/Calling.png" alt="Blog" class="card-img">
+                    <div class="card-body">
+                        <span class="badge badge-success" style="margin-bottom: var(--spacing-md);">Repairs</span>
+                        <h5 class="card-title">When to Call a Professional Electrician</h5>
+                        <p class="card-text">Know when DIY ends and professional help begins. Safety tips for electrical issues in your home.</p>
+                        <div style="display: flex; justify-content: space-between; align-items: center; color: #999; font-size: 0.9rem;">
+                            <span>March 5, 2026</span>
+                            <span>5 min read</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="blog-post" data-category="diy">
+                    <img src="images/Quick fix.png" alt="Blog" class="card-img">
+                    <div class="card-body">
+                        <span class="badge badge-primary" style="margin-bottom: var(--spacing-md);">DIY Guides</span>
+                        <h5 class="card-title">Quick Fixes for Leaky Faucets</h5>
+                        <p class="card-text">Step-by-step guide to fixing common faucet leaks yourself. Save money with these simple solutions.</p>
+                        <div style="display: flex; justify-content: space-between; align-items: center; color: #999; font-size: 0.9rem;">
+                            <span>March 1, 2026</span>
+                            <span>6 min read</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="blog-post" data-category="news">
+                    <img src="images/New Energy.png" alt="Blog" class="card-img">
+                    <div class="card-body">
+                        <span class="badge badge-primary" style="margin-bottom: var(--spacing-md);">News</span>
+                        <h5 class="card-title">New Energy Efficient Fixtures Available</h5>
+                        <p class="card-text">Latest innovations in energy-efficient home fixtures now available through our platform.</p>
+                        <div style="display: flex; justify-content: space-between; align-items: center; color: #999; font-size: 0.9rem;">
+                            <span>February 28, 2026</span>
+                            <span>3 min read</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="blog-post" data-category="maintenance">
+                    <img src="images/HVAC SYSTEM.png" alt="Blog" class="card-img">
+                    <div class="card-body">
+                        <span class="badge badge-secondary" style="margin-bottom: var(--spacing-md);">Maintenance</span>
+                        <h5 class="card-title">HVAC System Care & Maintenance</h5>
+                        <p class="card-text">Keep your HVAC system running smoothly with regular maintenance. A complete guide to seasonal care.</p>
+                        <div style="display: flex; justify-content: space-between; align-items: center; color: #999; font-size: 0.9rem;">
+                            <span>February 25, 2026</span>
+                            <span>5 min read</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recent Posts Sidebar -->
+    <section style="background: var(--light-color);">
+        <div class="container">
+            <div class="section-title">
+                <h2>Latest Articles</h2>
+            </div>
+            <div class="grid grid-3">
+                <div style="padding: var(--spacing-lg); background: white; border-radius: 8px; border-left: 4px solid var(--primary-color);">
+                    <h6 style="margin-bottom: var(--spacing-sm);">Spring Home Maintenance Checklist</h6>
+                    <p style="font-size: 0.85rem; color: #999; margin-bottom: var(--spacing-sm);">March 10, 2026</p>
+                    <p style="font-size: 0.9rem;">Prepare your home for spring with this comprehensive checklist...</p>
+                </div>
+                <div style="padding: var(--spacing-lg); background: white; border-radius: 8px; border-left: 4px solid var(--primary-color);">
+                    <h6 style="margin-bottom: var(--spacing-sm);">5 Easy Ways to Save on Energy Bills</h6>
+                    <p style="font-size: 0.85rem; color: #999; margin-bottom: var(--spacing-sm);">March 8, 2026</p>
+                    <p style="font-size: 0.9rem;">Simple tips to reduce your energy consumption...</p>
+                </div>
+                <div style="padding: var(--spacing-lg); background: white; border-radius: 8px; border-left: 4px solid var(--primary-color);">
+                    <h6 style="margin-bottom: var(--spacing-sm);">When to Call a Professional Electrician</h6>
+                    <p style="font-size: 0.85rem; color: #999; margin-bottom: var(--spacing-sm);">March 5, 2026</p>
+                    <p style="font-size: 0.9rem;">Know when DIY ends and professional help begins...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section style="background: linear-gradient(135deg, var(--secondary-color), var(--primary-color)); color: white; text-align: center;">
+        <div class="container">
+            <h2>Ready to Improve Your Home?</h2>
+            <p style="color: rgba(255, 255, 255, 0.9); font-size: 1.2rem; margin-bottom: var(--spacing-lg);">Book a professional to help with your home improvement projects</p>
+            <a href="booking.html" class="btn btn-outline" style="border-color: white; color: white; font-size: 1.1rem; padding: var(--spacing-md) var(--spacing-2xl);">Book a Service</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div>
+                <h4>About Us</h4>
+                <p>Home Services is your trusted platform for connecting with verified home service professionals.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <a href="services.html">Services</a>
+                <a href="providers.html">Providers</a>
+                <a href="pricing.html">Pricing</a>
+                <a href="blog.html">Blog</a>
+            </div>
+            <div>
+                <h4>Support</h4>
+                <a href="faq.html">FAQ</a>
+                <a href="contact.html">Contact</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+            </div>
+            <div>
+                <h4>Follow Us</h4>
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+                <a href="#">Instagram</a>
+                <a href="#">LinkedIn</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Home Services. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Chatbot -->
+    <div class="chatbot-container">
+        <button class="chatbot-button" title="Open Chat">💬</button>
+        <div class="chatbot-window">
+            <div class="chatbot-header">
+                <h5 style="margin: 0;">Chat Support</h5>
+                <button class="chatbot-close">✕</button>
+            </div>
+            <div class="chatbot-messages"></div>
+            <div class="chatbot-input-area">
+                <input type="text" class="chatbot-input" placeholder="Type your message...">
+                <button class="chatbot-send">➤</button>
+            </div>
+        </div>
+    </div>
+
+    <style>
+        .blog-filter {
+            background: white;
+            border: 2px solid var(--border-color);
+            padding: var(--spacing-sm) var(--spacing-md);
+            border-radius: 20px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .blog-filter:hover,
+        .blog-filter.active {
+            background: var(--primary-color);
+            color: white;
+            border-color: var(--primary-color);
+        }
+
+        .blog-post {
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .blog-post:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+
+    <script src="js/script.js"></script>
+    <script src="js/chatbot.js"></script>
+    <script>
+        // Filter blog posts
+        document.querySelectorAll('.blog-filter').forEach(btn => {
+            btn.addEventListener('click', function() {
+                document.querySelectorAll('.blog-filter').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+
+                const category = this.dataset.category;
+                const posts = document.querySelectorAll('.blog-post');
+
+                posts.forEach(post => {
+                    if (category === 'all' || post.dataset.category === category) {
+                        post.parentElement.style.display = '';
+                    } else {
+                        post.parentElement.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

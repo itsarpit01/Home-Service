@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Services - Professional Home Service Solutions</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <div class="logo">
+    <a href="index.html">
+        <img src="images/logo.png" alt="HomeServices" style="height: 40px; width: auto;">
+    </a>
+</div>
+            <button class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="providers.html">Providers</a>
+                <a href="pricing.html">Pricing</a>
+                <a href="blog.html">Blog</a>
+                <a href="contact.html">Contact</a>
+                <a href="dashboard.html">Dashboard</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Your Trusted Home Service Solution</h1>
+            <p>Connect with verified professionals for all your home needs</p>
+            <div style="margin-top: var(--spacing-lg);">
+                <button class="btn btn-primary btn-lg" onclick="scrollToSection('search-section')">Find Services</button>
+                <button class="btn btn-outline btn-lg" style="margin-left: var(--spacing-md);">Learn More</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Search Bar -->
+    <section id="search-section" style="background: var(--light-color); padding: var(--spacing-2xl) var(--spacing-md);">
+        <div class="container">
+            <div style="max-width: 600px; margin: 0 auto;">
+                <h3 style="text-align: center; margin-bottom: var(--spacing-lg);">Find Your Service</h3>
+                <input type="text" id="serviceSearch" placeholder="Search for services... e.g., Plumbing, Electrical, Cleaning" style="font-size: 1.1rem; padding: var(--spacing-md);">
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Services -->
+    <section>
+        <div class="container">
+            <div class="section-title">
+                <h2>Popular Services</h2>
+            </div>
+            <div class="grid grid-4" id="popularServices">
+                <div class="card" data-category="plumbing">
+                    <img src="images/Plumbing.png"" alt="Plumbing Service" class="card-img">
+                    <div class="card-body">
+                        <h5 class="card-title">Plumbing</h5>
+                        <p class="card-text">Professional plumbing repairs and installations</p>
+                        <div class="rating">
+                            <span class="star">★★★★★</span>
+                            <span>(250+ reviews)</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="card" data-category="electrical">
+                    <img src="images/Electrical.png" alt="Electrical Service" class="card-img">
+                    <div class="card-body">
+                        <h5 class="card-title">Electrical</h5>
+                        <p class="card-text">Expert electrical services and maintenance</p>
+                        <div class="rating">
+                            <span class="star">★★★★★</span>
+                            <span>(180+ reviews)</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="card" data-category="cleaning">
+                    <img src="images/Cleaning.png" alt="Cleaning Service" class="card-img">
+                    <div class="card-body">
+                        <h5 class="card-title">Cleaning</h5>
+                        <p class="card-text">Comprehensive home cleaning services</p>
+                        <div class="rating">
+                            <span class="star">★★★★★</span>
+                            <span>(320+ reviews)</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="card" data-category="painting">
+                    <img src="images/Painting.png" alt="Painting Service" class="card-img"
+                    <div class="card-body">
+                        <h5 class="card-title">Painting</h5>
+                        <p class="card-text">Interior and exterior painting solutions</p>
+                        <div class="rating">
+                            <span class="star">★★★★★</span>
+                            <span>(195+ reviews)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Categories -->
+    <section style="background: var(--light-color);">
+        <div class="container">
+            <div class="section-title">
+                <h2>Service Categories</h2>
+            </div>
+            <div class="grid grid-4" id="categories">
+                <div class="card text-center" style="cursor: pointer; transition: var(--transition);">
+                    <div style="font-size: 3rem; padding: var(--spacing-lg); background: rgba(255, 107, 53, 0.1);">🔧</div>
+                    <h5 class="card-title">Maintenance</h5>
+                    <p>Regular maintenance and repairs</p>
+                </div>
+                <div class="card text-center" style="cursor: pointer; transition: var(--transition);">
+                    <div style="font-size: 3rem; padding: var(--spacing-lg); background: rgba(0, 78, 137, 0.1);">🏠</div>
+                    <h5 class="card-title">Construction</h5>
+                    <p>Building and renovation services</p>
+                </div>
+                <div class="card text-center" style="cursor: pointer; transition: var(--transition);">
+                    <div style="font-size: 3rem; padding: var(--spacing-lg); background: rgba(247, 147, 30, 0.1);">🌿</div>
+                    <h5 class="card-title">Landscaping</h5>
+                    <p>Garden and outdoor services</p>
+                </div>
+                <div class="card text-center" style="cursor: pointer; transition: var(--transition);">
+                    <div style="font-size: 3rem; padding: var(--spacing-lg); background: rgba(39, 174, 96, 0.1);">✨</div>
+                    <h5 class="card-title">Deep Cleaning</h5>
+                    <p>Specialized cleaning services</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section>
+        <div class="container">
+            <div class="section-title">
+                <h2>How It Works</h2>
+            </div>
+            <div class="grid grid-4">
+                <div class="card text-center">
+                    <div style="background: var(--primary-color); color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; margin: 0 auto var(--spacing-lg);">1</div>
+                    <h5>Search</h5>
+                    <p>Browse and search services by category or location</p>
+                </div>
+                <div class="card text-center">
+                    <div style="background: var(--primary-color); color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; margin: 0 auto var(--spacing-lg);">2</div>
+                    <h5>Select</h5>
+                    <p>Choose from verified professionals with ratings</p>
+                </div>
+                <div class="card text-center">
+                    <div style="background: var(--primary-color); color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; margin: 0 auto var(--spacing-lg);">3</div>
+                    <h5>Book</h5>
+                    <p>Schedule your service at your convenient time</p>
+                </div>
+                <div class="card text-center">
+                    <div style="background: var(--primary-color); color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; margin: 0 auto var(--spacing-lg);">4</div>
+                    <h5>Relax</h5>
+                    <p>Sit back while professionals handle the work</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section style="background: var(--light-color);">
+        <div class="container">
+            <div class="section-title">
+                <h2>Why Choose Us</h2>
+            </div>
+            <div class="grid grid-3">
+                <div>
+                    <h4 style="color: var(--primary-color); margin-bottom: var(--spacing-md);">✓ Verified Professionals</h4>
+                    <p>All our service providers are thoroughly vetted and background checked for your peace of mind.</p>
+                </div>
+                <div>
+                    <h4 style="color: var(--primary-color); margin-bottom: var(--spacing-md);">✓ Competitive Pricing</h4>
+                    <p>Transparent pricing with no hidden charges. Get the best value for your money.</p>
+                </div>
+                <div>
+                    <h4 style="color: var(--primary-color); margin-bottom: var(--spacing-md);">✓ 24/7 Support</h4>
+                    <p>Our customer support team is available round the clock to assist you.</p>
+                </div>
+                <div>
+                    <h4 style="color: var(--primary-color); margin-bottom: var(--spacing-md);">✓ Quick Booking</h4>
+                    <p>Book services in just a few clicks with flexible scheduling options.</p>
+                </div>
+                <div>
+                    <h4 style="color: var(--primary-color); margin-bottom: var(--spacing-md);">✓ Quality Guarantee</h4>
+                    <p>We guarantee quality workmanship. If unsatisfied, we'll make it right.</p>
+                </div>
+                <div>
+                    <h4 style="color: var(--primary-color); margin-bottom: var(--spacing-md);">✓ Secure Payment</h4>
+                    <p>Multiple payment options with secure transactions and buyer protection.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Professionals -->
+    <section>
+        <div class="container">
+            <div class="section-title">
+                <h2>Featured Professionals</h2>
+            </div>
+            <div class="grid grid-3">
+                <div class="card">
+                    <img src="images/Rakesh.png" alt="Professional" class="card-img">
+                    <div class="card-body">
+                        <h5 class="card-title">Rakesh Kumar</h5>
+                        <p class="text-primary">Plumbing Expert</p>
+                        <div class="rating">
+                            <span class="star">★★★★★</span>
+                            <span>4.9/5</span>
+                        </div>
+                        <p style="font-size: 0.9rem; color: #999;">15+ years experience | 500+ jobs completed</p>
+                        <button class="btn btn-primary btn-sm" style="width: 100%;">View Profile</button>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="images/Sourav.png" alt="Professional" class="card-img">
+                    <div class="card-body">
+                        <h5 class="card-title">Sourav Singh</h5>
+                        <p class="text-primary">Electrical Specialist</p>
+                        <div class="rating">
+                            <span class="star">★★★★★</span>
+                            <span>4.8/5</span>
+                        </div>
+                        <p style="font-size: 0.9rem; color: #999;">12+ years experience | 450+ jobs completed</p>
+                        <button class="btn btn-primary btn-sm" style="width: 100%;">View Profile</button>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="images/Arjun.png" alt="Professional" class="card-img">
+                    <div class="card-body">
+                        <h5 class="card-title">Arjun Sharma</h5>
+                        <p class="text-primary">Painting Professional</p>
+                        <div class="rating">
+                            <span class="star">★★★★★</span>
+                            <span>4.7/5</span>
+                        </div>
+                        <p style="font-size: 0.9rem; color: #999;">10+ years experience | 380+ jobs completed</p>
+                        <button class="btn btn-primary btn-sm" style="width: 100%;">View Profile</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Testimonials -->
+    <section style="background: var(--light-color);">
+        <div class="container">
+            <div class="section-title">
+                <h2>What Our Customers Say</h2>
+            </div>
+            <div class="grid grid-3">
+                <div class="card">
+                    <div style="padding: var(--spacing-lg);">
+                        <div class="rating" style="margin-bottom: var(--spacing-md);">
+                            <span class="star">★★★★★</span>
+                        </div>
+                        <p class="testimonial-text">"Excellent service! The plumber was professional, on time, and solved our issue efficiently. Highly recommended!"</p>
+                        <p class="testimonial-author">- Emily Brown</p>
+                    </div>
+                </div> 
+                <div class="card">
+                    <div style="padding: var(--spacing-lg);">
+                        <div class="rating" style="margin-bottom: var(--spacing-md);">
+                            <span class="star">★★★★★</span>
+                        </div>
+                        <p class="testimonial-text">"Amazing experience from start to finish. The painter did an incredible job and transformed our room completely."</p>
+                        <p class="testimonial-author">- Anish Sharma</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div style="padding: var(--spacing-lg);">
+                        <div class="rating" style="margin-bottom: var(--spacing-md);">
+                            <span class="star">★★★★★</span>
+                        </div>
+                        <p class="testimonial-text">"Best home service platform ever! Easy booking, reliable professionals, and great customer support. 5 stars!"</p>
+                        <p class="testimonial-author">- Divya Gupta</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Statistics -->
+    <section>
+        <div class="container">
+            <div class="grid grid-4" style="text-align: center;">
+                <div>
+                    <h2 style="color: var(--primary-color); margin-bottom: var(--spacing-sm);" id="stat1">5000+</h2>
+                    <p style="font-size: 1.1rem;">Completed Services</p>
+                </div>
+                <div>
+                    <h2 style="color: var(--primary-color); margin-bottom: var(--spacing-sm);" id="stat2">250+</h2>
+                    <p style="font-size: 1.1rem;">Verified Professionals</p>
+                </div>
+                <div>
+                    <h2 style="color: var(--primary-color); margin-bottom: var(--spacing-sm);" id="stat3">4.8</h2>
+                    <p style="font-size: 1.1rem;">Average Rating</p>
+                </div>
+                <div>
+                    <h2 style="color: var(--primary-color); margin-bottom: var(--spacing-sm);" id="stat4">10000+</h2>
+                    <p style="font-size: 1.1rem;">Happy Customers</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section style="background: linear-gradient(135deg, var(--secondary-color), var(--primary-color)); color: white; text-align: center;">
+        <div class="container">
+            <h2>Ready to Get Started?</h2>
+            <p style="color: rgba(255, 255, 255, 0.9); font-size: 1.2rem; margin-bottom: var(--spacing-lg);">Book your first service today and experience the difference!</p>
+            <a href="services.html" class="btn btn-outline" style="border-color: white; color: white; font-size: 1.1rem; padding: var(--spacing-md) var(--spacing-2xl);">Book a Service</a>
+        </div>
+    </section>
+
+    <!-- Contact Strip -->
+    <section style="background: var(--dark-color); color: white; text-align: center;">
+        <div class="container">
+            <div class="grid grid-3" style="text-align: left;">
+                <div>
+                    <h5 style="color: var(--accent-color); margin-bottom: var(--spacing-sm);">📞 Call Us</h5>
+                    <p>1-800-HOME-SVC</p>
+                </div>
+                <div>
+                    <h5 style="color: var(--accent-color); margin-bottom: var(--spacing-sm);">✉️ Email Us</h5>
+                    <p>support@homeservices.com</p>
+                </div>
+                <div>
+                    <h5 style="color: var(--accent-color); margin-bottom: var(--spacing-sm);">⏰ Working Hours</h5>
+                    <p>24/7 Emergency | 9 AM - 8 PM Regular</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div>
+                <h4>About Us</h4>
+                <p>Home Services is your trusted platform for connecting with verified home service professionals.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <a href="services.html">Services</a>
+                <a href="providers.html">Providers</a>
+                <a href="pricing.html">Pricing</a>
+                <a href="blog.html">Blog</a>
+            </div>
+            <div>
+                <h4>Support</h4>
+                <a href="faq.html">FAQ</a>
+                <a href="contact.html">Contact</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+            </div>
+            <div>
+                <h4>Follow Us</h4>
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+                <a href="#">Instagram</a>
+                <a href="#">LinkedIn</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Home Services. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Chatbot -->
+    <div class="chatbot-container">
+        <button class="chatbot-button" title="Open Chat">💬</button>
+        <div class="chatbot-window">
+            <div class="chatbot-header">
+                <h5 style="margin: 0;">Chat Support</h5>
+                <button class="chatbot-close">✕</button>
+            </div>
+            <div class="chatbot-messages"></div>
+            <div class="chatbot-input-area">
+                <input type="text" class="chatbot-input" placeholder="Type your message...">
+                <button class="chatbot-send">➤</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="js/chatbot.js"></script>
+    <script>
+        // Animate statistics on page load
+        window.addEventListener('load', () => {
+            animateCounter('stat1', 5000, 2000);
+            animateCounter('stat2', 250, 2000);
+            animateCounter('stat3', 4.8, 2000);
+            animateCounter('stat4', 10000, 2000);
+        });
+    </script>
+</body>
+</html>

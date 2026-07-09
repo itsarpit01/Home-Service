@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Providers - Home Services</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <div class="logo">
+    <a href="index.html">
+        <img src="images/logo.png" alt="HomeServices" style="height: 40px; width: auto;">
+    </a>
+</div>
+            <button class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="providers.html">Providers</a>
+                <a href="pricing.html">Pricing</a>
+                <a href="blog.html">Blog</a>
+                <a href="contact.html">Contact</a>
+                <a href="dashboard.html">Dashboard</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Our Service Providers</h1>
+            <p>Choose from our verified and experienced professionals</p>
+        </div>
+    </section>
+
+    <!-- Search Bar -->
+    <section style="background: var(--light-color);">
+        <div class="container">
+            <input type="text" id="providerSearch" placeholder="Search by name, service, or specialty..." style="font-size: 1.1rem; padding: var(--spacing-md);">
+        </div>
+    </section>
+
+    <!-- Category Filters -->
+    <section style="background: var(--light-color);">
+        <div class="container">
+            <div style="margin-bottom: var(--spacing-md);">
+                <label style="font-weight: 600; display: block; margin-bottom: var(--spacing-sm);">Filter by Service Category</label>
+                <div style="display: flex; gap: var(--spacing-md); flex-wrap: wrap;">
+                    <button class="filter-btn active" data-category="all">All Services</button>
+                    <button class="filter-btn" data-category="plumbing">Plumbing</button>
+                    <button class="filter-btn" data-category="electrical">Electrical</button>
+                    <button class="filter-btn" data-category="cleaning">Cleaning</button>
+                    <button class="filter-btn" data-category="carpentry">Carpentry</button>
+                    <button class="filter-btn" data-category="painting">Painting</button>
+                    <button class="filter-btn" data-category="hvac">HVAC</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Provider Grid -->
+    <section>
+        <div class="container">
+            <div class="grid grid-3" id="providersContainer">
+                <!-- Provider 1 -->
+                <div class="card provider-card" data-category="plumbing">
+                    <img src="images/Rakesh.png" alt="Provider" class="card-img">
+                    <div class="card-body">
+                        <h5 class="card-title">Rakesh Kumar</h5>
+                        <p class="text-primary" style="font-size: 0.9rem; margin-bottom: var(--spacing-sm);">Plumbing Expert</p>
+                        <div class="rating" style="margin-bottom: var(--spacing-md);">
+                            <span class="star">★★★★★</span>
+                            <span>(150+ jobs)</span>
+                        </div>
+                        <p style="font-size: 0.85rem; color: #999; margin-bottom: var(--spacing-md);">15+ years experience | Available now</p>
+                        <div style="display: flex; gap: var(--spacing-sm);">
+                            <button class="btn btn-primary btn-sm" style="flex: 1;">View Profile</button>
+                            <button class="btn btn-outline btn-sm" style="flex: 1;">Message</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Provider 2 -->
+                <div class="card provider-card" data-category="electrical">
+                    <img src="images/Sourav.png" alt="Provider" class="card-img">
+                    <div class="card-body">
+                        <h5 class="card-title">Sourav Singh</h5>
+                        <p class="text-primary" style="font-size: 0.9rem; margin-bottom: var(--spacing-sm);">Electrical Specialist</p>
+                        <div class="rating" style="margin-bottom: var(--spacing-md);">
+                            <span class="star">★★★★★</span>
+                            <span>(180+ jobs)</span>
+                        </div>
+                        <p style="font-size: 0.85rem; color: #999; margin-bottom: var(--spacing-md);">12+ years experience | Available now</p>
+                        <div style="display: flex; gap: var(--spacing-sm);">
+                            <button class="btn btn-primary btn-sm" style="flex: 1;">View Profile</button>
+                            <button class="btn btn-outline btn-sm" style="flex: 1;">Message</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Provider 3 -->
+                <div class="card provider-card" data-category="cleaning">
+                    <img src="images/Priya.png" alt="Provider" class="card-img">
+                    <div class="card-body">
+                        <h5 class="card-title">Priya Verma</h5>
+                        <p class="text-primary" style="font-size: 0.9rem; margin-bottom: var(--spacing-sm);">Cleaning Professional</p>
+                        <div class="rating" style="margin-bottom: var(--spacing-md);">
+                            <span class="star">★★★★★</span>
+                            <span>(220+ jobs)</span>
+                        </div>
+                        <p style="font-size: 0.85rem; color: #999; margin-bottom: var(--spacing-md);">8+ years experience | Available now</p>
+                        <div style="display: flex; gap: var(--spacing-sm);">
+                            <button class="btn btn-primary btn-sm" style="flex: 1;">View Profile</button>
+                            <button class="btn btn-outline btn-sm" style="flex: 1;">Message</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Provider 4 -->
+                <div class="card provider-card" data-category="painting">
+                    <img src="images/Deepak.png" alt="Provider" class="card-img">
+                    <div class="card-body">
+                        <h5 class="card-title">Deepak Patel</h5>
+                        <p class="text-primary" style="font-size: 0.9rem; margin-bottom: var(--spacing-sm);">Painting Expert</p>
+                        <div class="rating" style="margin-bottom: var(--spacing-md);">
+                            <span class="star">★★★★★</span>
+                            <span>(200+ jobs)</span>
+                        </div>
+                        <p style="font-size: 0.85rem; color: #999; margin-bottom: var(--spacing-md);">10+ years experience | Available now</p>
+                        <div style="display: flex; gap: var(--spacing-sm);">
+                            <button class="btn btn-primary btn-sm" style="flex: 1;">View Profile</button>
+                            <button class="btn btn-outline btn-sm" style="flex: 1;">Message</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Provider 5 -->
+                <div class="card provider-card" data-category="carpentry">
+                    <img src="images/Reddy.png" alt="Provider" class="card-img">
+                    <div class="card-body">
+                        <h5 class="card-title">Vikram Reddy</h5>
+                        <p class="text-primary" style="font-size: 0.9rem; margin-bottom: var(--spacing-sm);">Carpentry Specialist</p>
+                        <div class="rating" style="margin-bottom: var(--spacing-md);">
+                            <span class="star">★★★★★</span>
+                            <span>(170+ jobs)</span>
+                        </div>
+                        <p style="font-size: 0.85rem; color: #999; margin-bottom: var(--spacing-md);">14+ years experience | Available now</p>
+                        <div style="display: flex; gap: var(--spacing-sm);">
+                            <button class="btn btn-primary btn-sm" style="flex: 1;">View Profile</button>
+                            <button class="btn btn-outline btn-sm" style="flex: 1;">Message</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Provider 6 -->
+                <div class="card provider-card" data-category="hvac">
+                    <img src="images/Neha.png" alt="Provider" class="card-img">
+                    <div class="card-body">
+                        <h5 class="card-title">Neha Gupta</h5>
+                        <p class="text-primary" style="font-size: 0.9rem; margin-bottom: var(--spacing-sm);">HVAC Technician</p>
+                        <div class="rating" style="margin-bottom: var(--spacing-md);">
+                            <span class="star">★★★★★</span>
+                            <span>(140+ jobs)</span>
+                        </div>
+                        <p style="font-size: 0.85rem; color: #999; margin-bottom: var(--spacing-md);">11+ years experience | Available now</p>
+                        <div style="display: flex; gap: var(--spacing-sm);">
+                            <button class="btn btn-primary btn-sm" style="flex: 1;">View Profile</button>
+                            <button class="btn btn-outline btn-sm" style="flex: 1;">Message</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Professionals -->
+    <section style="background: var(--light-color);">
+        <div class="container">
+            <div class="section-title">
+                <h2>Top Rated Professionals</h2>
+            </div>
+            <div class="grid grid-3">
+                <div class="card">
+                    <div style="background: linear-gradient(135deg, var(--primary-color), var(--accent-color)); color: white; padding: var(--spacing-lg); text-align: center;">
+                        <h2 style="margin-bottom: 0;">🏆</h2>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Rakesh Kumar</h5>
+                        <div class="rating" style="margin-bottom: var(--spacing-md);">
+                            <span class="star">★★★★★</span>
+                            <span>4.9/5</span>
+                        </div>
+                        <p style="font-size: 0.9rem; color: #666; margin-bottom: var(--spacing-md);">Trusted by 500+ customers | 150+ completed jobs</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div style="background: linear-gradient(135deg, var(--secondary-color), var(--primary-color)); color: white; padding: var(--spacing-lg); text-align: center;">
+                        <h2 style="margin-bottom: 0;">⭐</h2>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Priya Verma</h5>
+                        <div class="rating" style="margin-bottom: var(--spacing-md);">
+                            <span class="star">★★★★★</span>
+                            <span>4.8/5</span>
+                        </div>
+                        <p style="font-size: 0.9rem; color: #666; margin-bottom: var(--spacing-md);">Trusted by 480+ customers | 180+ completed jobs</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div style="background: linear-gradient(135deg, var(--accent-color), var(--primary-color)); color: white; padding: var(--spacing-lg); text-align: center;">
+                        <h2 style="margin-bottom: 0;">✨</h2>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Neha Gupta</h5>
+                        <div class="rating" style="margin-bottom: var(--spacing-md);">
+                            <span class="star">★★★★★</span>
+                            <span>4.7/5</span>
+                        </div>
+                        <p style="font-size: 0.9rem; color: #666; margin-bottom: var(--spacing-md);">Trusted by 450+ customers | 220+ completed jobs</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ratings Overview -->
+    <section>
+        <div class="container">
+            <div class="section-title">
+                <h2>Provider Ratings Distribution</h2>
+            </div>
+            <div class="grid grid-3">
+                <div style="text-align: center; padding: var(--spacing-lg); background: var(--light-color); border-radius: 8px;">
+                    <h3 style="color: var(--primary-color); margin-bottom: var(--spacing-sm);">4.8★</h3>
+                    <p style="color: #666;">Average Rating Across All Providers</p>
+                </div>
+                <div style="text-align: center; padding: var(--spacing-lg); background: var(--light-color); border-radius: 8px;">
+                    <h3 style="color: var(--primary-color); margin-bottom: var(--spacing-sm);">98%</h3>
+                    <p style="color: #666;">Customer Satisfaction Rate</p>
+                </div>
+                <div style="text-align: center; padding: var(--spacing-lg); background: var(--light-color); border-radius: 8px;">
+                    <h3 style="color: var(--primary-color); margin-bottom: var(--spacing-sm);">2000+</h3>
+                    <p style="color: #666;">Total Reviews & Ratings</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section style="background: linear-gradient(135deg, var(--secondary-color), var(--primary-color)); color: white; text-align: center;">
+        <div class="container">
+            <h2>Find Your Perfect Service Provider</h2>
+            <p style="color: rgba(255, 255, 255, 0.9); font-size: 1.2rem; margin-bottom: var(--spacing-lg);">Book now and experience professional service</p>
+            <a href="booking.html" class="btn btn-outline" style="border-color: white; color: white; font-size: 1.1rem; padding: var(--spacing-md) var(--spacing-2xl);">Book a Service</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div>
+                <h4>About Us</h4>
+                <p>Home Services is your trusted platform for connecting with verified home service professionals.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <a href="services.html">Services</a>
+                <a href="providers.html">Providers</a>
+                <a href="pricing.html">Pricing</a>
+                <a href="blog.html">Blog</a>
+            </div>
+            <div>
+                <h4>Support</h4>
+                <a href="faq.html">FAQ</a>
+                <a href="contact.html">Contact</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+            </div>
+            <div>
+                <h4>Follow Us</h4>
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+                <a href="#">Instagram</a>
+                <a href="#">LinkedIn</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Home Services. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Chatbot -->
+    <div class="chatbot-container">
+        <button class="chatbot-button" title="Open Chat">💬</button>
+        <div class="chatbot-window">
+            <div class="chatbot-header">
+                <h5 style="margin: 0;">Chat Support</h5>
+                <button class="chatbot-close">✕</button>
+            </div>
+            <div class="chatbot-messages"></div>
+            <div class="chatbot-input-area">
+                <input type="text" class="chatbot-input" placeholder="Type your message...">
+                <button class="chatbot-send">➤</button>
+            </div>
+        </div>
+    </div>
+
+    <style>
+        .filter-btn {
+            background: white;
+            border: 2px solid var(--border-color);
+            padding: var(--spacing-sm) var(--spacing-md);
+            border-radius: 20px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: var(--primary-color);
+            color: white;
+            border-color: var(--primary-color);
+        }
+    </style>
+
+    <script src="js/script.js"></script>
+    <script src="js/chatbot.js"></script>
+    <script>
+        // Filter providers by category
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+
+                const category = this.dataset.category;
+                const providers = document.querySelectorAll('.provider-card');
+
+                providers.forEach(provider => {
+                    if (category === 'all' || provider.dataset.category === category) {
+                        provider.parentElement.style.display = '';
+                    } else {
+                        provider.parentElement.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Search providers
+        document.getElementById('providerSearch').addEventListener('input', function() {
+            const searchTerm = this.value.toLowerCase();
+            const providers = document.querySelectorAll('.provider-card');
+
+            providers.forEach(provider => {
+                const name = provider.querySelector('.card-title').textContent.toLowerCase();
+                const specialty = provider.querySelector('.text-primary').textContent.toLowerCase();
+
+                if (name.includes(searchTerm) || specialty.includes(searchTerm)) {
+                    provider.parentElement.style.display = '';
+                } else {
+                    provider.parentElement.style.display = 'none';
+                }
+            });
+        });
+    </script>
+</body>
+</html>

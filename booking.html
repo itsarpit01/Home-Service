@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Service - Home Services</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <div class="logo">
+    <a href="index.html">
+        <img src="images/logo.png" alt="HomeServices" style="height: 40px; width: auto;">
+    </a>
+</div>
+            <button class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="providers.html">Providers</a>
+                <a href="pricing.html">Pricing</a>
+                <a href="blog.html">Blog</a>
+                <a href="contact.html">Contact</a>
+                <a href="dashboard.html">Dashboard</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Book Your Service</h1>
+            <p>Simple and easy booking in just 4 steps</p>
+        </div>
+    </section>
+
+    <!-- Booking Form -->
+    <section>
+        <div class="container" style="max-width: 900px;">
+            <!-- Step Indicator -->
+            <div style="display: flex; justify-content: space-between; margin-bottom: var(--spacing-2xl);">
+                <div style="text-align: center; flex: 1;">
+                    <div style="background: var(--primary-color); color: white; width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 600; margin: 0 auto var(--spacing-sm);">1</div>
+                    <p style="font-weight: 600;">Service</p>
+                </div>
+                <div style="flex: 1; display: flex; align-items: center; justify-content: center; margin-bottom: var(--spacing-md);">
+                    <div style="height: 2px; background: var(--border-color); flex: 1;"></div>
+                </div>
+                <div style="text-align: center; flex: 1;">
+                    <div style="background: #ddd; color: #666; width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 600; margin: 0 auto var(--spacing-sm);">2</div>
+                    <p style="font-weight: 600;">Provider</p>
+                </div>
+                <div style="flex: 1; display: flex; align-items: center; justify-content: center; margin-bottom: var(--spacing-md);">
+                    <div style="height: 2px; background: var(--border-color); flex: 1;"></div>
+                </div>
+                <div style="text-align: center; flex: 1;">
+                    <div style="background: #ddd; color: #666; width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 600; margin: 0 auto var(--spacing-sm);">3</div>
+                    <p style="font-weight: 600;">Date & Time</p>
+                </div>
+                <div style="flex: 1; display: flex; align-items: center; justify-content: center; margin-bottom: var(--spacing-md);">
+                    <div style="height: 2px; background: var(--border-color); flex: 1;"></div>
+                </div>
+                <div style="text-align: center; flex: 1;">
+                    <div style="background: #ddd; color: #666; width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 600; margin: 0 auto var(--spacing-sm);">4</div>
+                    <p style="font-weight: 600;">Summary</p>
+                </div>
+            </div>
+
+            <!-- Step 1: Service Selection -->
+            <div id="step1" class="booking-step" style="background: var(--light-color); padding: var(--spacing-2xl); border-radius: 10px; margin-bottom: var(--spacing-lg);">
+                <h3 style="margin-bottom: var(--spacing-lg);">Step 1: Select Service</h3>
+                <div class="grid grid-3">
+                    <div class="service-card" data-service="plumbing" style="background: white; padding: var(--spacing-lg); border-radius: 8px; cursor: pointer; border: 2px solid var(--border-color); transition: var(--transition);">
+                        <p style="font-size: 2rem; margin-bottom: var(--spacing-md);">🔧</p>
+                        <h5 style="margin-bottom: var(--spacing-sm);">Plumbing</h5>
+                        <p style="font-size: 0.9rem; color: #666;">From $150</p>
+                    </div>
+                    <div class="service-card" data-service="electrical" style="background: white; padding: var(--spacing-lg); border-radius: 8px; cursor: pointer; border: 2px solid var(--border-color); transition: var(--transition);">
+                        <p style="font-size: 2rem; margin-bottom: var(--spacing-md);">⚡</p>
+                        <h5 style="margin-bottom: var(--spacing-sm);">Electrical</h5>
+                        <p style="font-size: 0.9rem; color: #666;">From $180</p>
+                    </div>
+                    <div class="service-card" data-service="cleaning" style="background: white; padding: var(--spacing-lg); border-radius: 8px; cursor: pointer; border: 2px solid var(--border-color); transition: var(--transition);">
+                        <p style="font-size: 2rem; margin-bottom: var(--spacing-md);">🧹</p>
+                        <h5 style="margin-bottom: var(--spacing-sm);">Cleaning</h5>
+                        <p style="font-size: 0.9rem; color: #666;">From $100</p>
+                    </div>
+                    <div class="service-card" data-service="carpentry" style="background: white; padding: var(--spacing-lg); border-radius: 8px; cursor: pointer; border: 2px solid var(--border-color); transition: var(--transition);">
+                        <p style="font-size: 2rem; margin-bottom: var(--spacing-md);">🪛</p>
+                        <h5 style="margin-bottom: var(--spacing-sm);">Carpentry</h5>
+                        <p style="font-size: 0.9rem; color: #666;">From $200</p>
+                    </div>
+                    <div class="service-card" data-service="painting" style="background: white; padding: var(--spacing-lg); border-radius: 8px; cursor: pointer; border: 2px solid var(--border-color); transition: var(--transition);">
+                        <p style="font-size: 2rem; margin-bottom: var(--spacing-md);">🎨</p>
+                        <h5 style="margin-bottom: var(--spacing-sm);">Painting</h5>
+                        <p style="font-size: 0.9rem; color: #666;">From $120</p>
+                    </div>
+                    <div class="service-card" data-service="hvac" style="background: white; padding: var(--spacing-lg); border-radius: 8px; cursor: pointer; border: 2px solid var(--border-color); transition: var(--transition);">
+                        <p style="font-size: 2rem; margin-bottom: var(--spacing-md);">❄️</p>
+                        <h5 style="margin-bottom: var(--spacing-sm);">HVAC</h5>
+                        <p style="font-size: 0.9rem; color: #666;">From $250</p>
+                    </div>
+                </div>
+                <div style="text-align: right; margin-top: var(--spacing-lg);">
+                    <button class="btn btn-primary" onclick="nextStep()">Next Step</button>
+                </div>
+            </div>
+
+            <!-- Step 2: Provider Selection -->
+            <div id="step2" class="booking-step" style="display: none; background: var(--light-color); padding: var(--spacing-2xl); border-radius: 10px; margin-bottom: var(--spacing-lg);">
+                <h3 style="margin-bottom: var(--spacing-lg);">Step 2: Select Provider</h3>
+                <div class="grid grid-3" id="providersSelect">
+                    <div class="provider-card" data-provider="rakesh-kumar" style="background: white; padding: var(--spacing-lg); border-radius: 8px; cursor: pointer; border: 2px solid var(--border-color); transition: var(--transition);">
+                        <img src="images/rakesh-kumar.jpg" alt="Provider" style="width: 100%; height: 150px; object-fit: cover; border-radius: 5px; margin-bottom: var(--spacing-md);">
+                        <h5 style="margin-bottom: var(--spacing-sm);">Rakesh Kumar</h5>
+                        <div class="rating" style="margin-bottom: var(--spacing-sm);">
+                            <span class="star">★★★★★</span>
+                        </div>
+                        <p style="font-size: 0.85rem; color: #999;">$150/hour | 15+ years</p>
+                    </div>
+                    <div class="provider-card" data-provider="sourav-singh" style="background: white; padding: var(--spacing-lg); border-radius: 8px; cursor: pointer; border: 2px solid var(--border-color); transition: var(--transition);">
+                        <img src="images/sourav-singh.jpg" alt="Provider" style="width: 100%; height: 150px; object-fit: cover; border-radius: 5px; margin-bottom: var(--spacing-md);">
+                        <h5 style="margin-bottom: var(--spacing-sm);">Sourav Singh</h5>
+                        <div class="rating" style="margin-bottom: var(--spacing-sm);">
+                            <span class="star">★★★★★</span>
+                        </div>
+                        <p style="font-size: 0.85rem; color: #999;">$160/hour | 12+ years</p>
+                    </div>
+                    <div class="provider-card" data-provider="priya-verma" style="background: white; padding: var(--spacing-lg); border-radius: 8px; cursor: pointer; border: 2px solid var(--border-color); transition: var(--transition);">
+                        <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=300&h=200&fit=crop" alt="Provider" style="width: 100%; height: 150px; object-fit: cover; border-radius: 5px; margin-bottom: var(--spacing-md);">
+                        <h5 style="margin-bottom: var(--spacing-sm);">Priya Verma</h5>
+                        <div class="rating" style="margin-bottom: var(--spacing-sm);">
+                            <span class="star">★★★★★</span>
+                        </div>
+                        <p style="font-size: 0.85rem; color: #999;">$140/hour | 10+ years</p>
+                    </div>
+                </div>
+                <div style="text-align: right; margin-top: var(--spacing-lg);">
+                    <button class="btn btn-outline" onclick="prevStep()">Back</button>
+                    <button class="btn btn-primary" onclick="nextStep()" style="margin-left: var(--spacing-md);">Next Step</button>
+                </div>
+            </div>
+
+            <!-- Step 3: Date & Time Selection -->
+            <div id="step3" class="booking-step" style="display: none; background: var(--light-color); padding: var(--spacing-2xl); border-radius: 10px; margin-bottom: var(--spacing-lg);">
+                <h3 style="margin-bottom: var(--spacing-lg);">Step 3: Select Date & Time</h3>
+                <div class="grid grid-2" style="gap: var(--spacing-lg);">
+                    <div class="form-group">
+                        <label>Preferred Date</label>
+                        <input type="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Preferred Time</label>
+                        <select required>
+                            <option value="">Select Time</option>
+                            <option value="8am">8:00 AM</option>
+                            <option value="9am">9:00 AM</option>
+                            <option value="10am">10:00 AM</option>
+                            <option value="11am">11:00 AM</option>
+                            <option value="12pm">12:00 PM</option>
+                            <option value="1pm">1:00 PM</option>
+                            <option value="2pm">2:00 PM</option>
+                            <option value="3pm">3:00 PM</option>
+                            <option value="4pm">4:00 PM</option>
+                            <option value="5pm">5:00 PM</option>
+                        </select>
+                    </div>
+                    <div class="form-group" style="grid-column: span 2;">
+                        <label>Address</label>
+                        <input type="text" placeholder="Enter your service address" required>
+                    </div>
+                    <div class="form-group" style="grid-column: span 2;">
+                        <label>Service Details</label>
+                        <textarea placeholder="Describe the service you need..." required></textarea>
+                    </div>
+                </div>
+                <div style="text-align: right; margin-top: var(--spacing-lg);">
+                    <button class="btn btn-outline" onclick="prevStep()">Back</button>
+                    <button class="btn btn-primary" onclick="nextStep()" style="margin-left: var(--spacing-md);">Next Step</button>
+                </div>
+            </div>
+
+            <!-- Step 4: Booking Summary -->
+            <div id="step4" class="booking-step" style="display: none; background: var(--light-color); padding: var(--spacing-2xl); border-radius: 10px; margin-bottom: var(--spacing-lg);">
+                <h3 style="margin-bottom: var(--spacing-lg);">Step 4: Booking Summary</h3>
+                
+                <div style="background: white; padding: var(--spacing-lg); border-radius: 8px; margin-bottom: var(--spacing-lg);">
+                    <h5 style="margin-bottom: var(--spacing-lg);">Booking Details</h5>
+                    <div style="border-bottom: 1px solid var(--border-color); padding-bottom: var(--spacing-md); margin-bottom: var(--spacing-md);">
+                        <p style="color: #666; margin-bottom: var(--spacing-xs);">Service</p>
+                        <p style="font-weight: 600;">Plumbing Services</p>
+                    </div>
+                    <div style="border-bottom: 1px solid var(--border-color); padding-bottom: var(--spacing-md); margin-bottom: var(--spacing-md);">
+                        <p style="color: #666; margin-bottom: var(--spacing-xs);">Provider</p>
+                        <p style=\"font-weight: 600;\">Rakesh Kumar</p>
+                    </div>
+                    <div style="border-bottom: 1px solid var(--border-color); padding-bottom: var(--spacing-md); margin-bottom: var(--spacing-md);">
+                        <p style="color: #666; margin-bottom: var(--spacing-xs);">Date & Time</p>
+                        <p style="font-weight: 600;">March 25, 2026 at 10:00 AM</p>
+                    </div>
+                    <div>
+                        <p style="color: #666; margin-bottom: var(--spacing-xs);">Address</p>
+                        <p style="font-weight: 600;">123 Main Street, Apt 4B</p>
+                    </div>
+                </div>
+
+                <div style="background: white; padding: var(--spacing-lg); border-radius: 8px; margin-bottom: var(--spacing-lg);">
+                    <h5 style="margin-bottom: var(--spacing-lg);">Payment Summary</h5>
+                    <div style="display: flex; justify-content: space-between; margin-bottom: var(--spacing-md);">
+                        <span>Service Fee (2 hours)</span>
+                        <span>$300</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; margin-bottom: var(--spacing-md);">
+                        <span>Tax</span>
+                        <span>$24</span>
+                    </div>
+                    <div style="border-top: 1px solid var(--border-color); padding-top: var(--spacing-md); display: flex; justify-content: space-between; font-weight: 600; font-size: 1.1rem;">
+                        <span>Total Amount</span>
+                        <span style="color: var(--primary-color);">$324</span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox" required> I agree to the Terms & Conditions
+                    </label>
+                </div>
+
+                <div style="text-align: right;">
+                    <button class="btn btn-outline" onclick="prevStep()">Back</button>
+                    <button class="btn btn-primary" style="margin-left: var(--spacing-md); padding: var(--spacing-md) var(--spacing-2xl);">Confirm Booking</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div>
+                <h4>About Us</h4>
+                <p>Home Services is your trusted platform for connecting with verified home service professionals.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <a href="services.html">Services</a>
+                <a href="providers.html">Providers</a>
+                <a href="pricing.html">Pricing</a>
+                <a href="blog.html">Blog</a>
+            </div>
+            <div>
+                <h4>Support</h4>
+                <a href="faq.html">FAQ</a>
+                <a href="contact.html">Contact</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+            </div>
+            <div>
+                <h4>Follow Us</h4>
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+                <a href="#">Instagram</a>
+                <a href="#">LinkedIn</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Home Services. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Chatbot -->
+    <div class="chatbot-container">
+        <button class="chatbot-button" title="Open Chat">💬</button>
+        <div class="chatbot-window">
+            <div class="chatbot-header">
+                <h5 style="margin: 0;">Chat Support</h5>
+                <button class="chatbot-close">✕</button>
+            </div>
+            <div class="chatbot-messages"></div>
+            <div class="chatbot-input-area">
+                <input type="text" class="chatbot-input" placeholder="Type your message...">
+                <button class="chatbot-send">➤</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="js/chatbot.js"></script>
+    <script>
+        let currentStep = 1;
+        let selectedService = '';
+        let selectedProvider = '';
+
+        document.querySelectorAll('.service-card').forEach(card => {
+            card.addEventListener('click', function() {
+                document.querySelectorAll('.service-card').forEach(c => c.style.borderColor = 'var(--border-color)');
+                this.style.borderColor = 'var(--primary-color)';
+                selectedService = this.dataset.service;
+            });
+        });
+
+        document.querySelectorAll('.provider-card').forEach(card => {
+            card.addEventListener('click', function() {
+                document.querySelectorAll('.provider-card').forEach(c => c.style.borderColor = 'var(--border-color)');
+                this.style.borderColor = 'var(--primary-color)';
+                selectedProvider = this.dataset.provider;
+            });
+        });
+
+        function nextStep() {
+            if (currentStep < 4) {
+                document.getElementById(`step${currentStep}`).style.display = 'none';
+                currentStep++;
+                document.getElementById(`step${currentStep}`).style.display = 'block';
+                window.scrollTo(0, 0);
+            }
+        }
+
+        function prevStep() {
+            if (currentStep > 1) {
+                document.getElementById(`step${currentStep}`).style.display = 'none';
+                currentStep--;
+                document.getElementById(`step${currentStep}`).style.display = 'block';
+                window.scrollTo(0, 0);
+            }
+        }
+    </script>
+</body>
+</html>

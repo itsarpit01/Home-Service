@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Home Services</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="css/style.css">
+ <style>
+    .contact-form-col input,
+.contact-form-col select,
+.contact-form-col textarea,
+select {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    min-height: 50px;
+    font-size: 1.1rem;
+    padding: var(--spacing-sm) var(--spacing-md);
+}
+select#subject {
+        font-size: 1rem;
+    }
+    select {
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23555' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+        background-repeat: no-repeat;
+        background-position: right 12px center;
+        padding-right: 36px;
+    }
+
+    @media (max-width: 768px) {
+        .contact-grid {
+            grid-template-columns: 1fr;
+            gap: var(--spacing-lg);
+        }
+    }
+
+    @media (max-width: 480px) {
+        .contact-grid {
+            gap: var(--spacing-md);
+        }
+        .contact-form-col input,
+        .contact-form-col select,
+        .contact-form-col textarea,
+        select {
+            font-size: 16px;
+        }
+    }
+</style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <div class="logo">
+    <a href="index.html">
+        <img src="images/logo.png" alt="HomeServices" style="height: 40px; width: auto;">
+    </a>
+</div>
+            <button class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="providers.html">Providers</a>
+                <a href="pricing.html">Pricing</a>
+                <a href="blog.html">Blog</a>
+                <a href="contact.html">Contact</a>
+                <a href="dashboard.html">Dashboard</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Contact Us</h1>
+            <p>We'd love to hear from you</p>
+        </div>
+    </section>
+
+    <!-- Contact Form & Info -->
+    <section>
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div class="contact-form-col">
+                    <h3 style="margin-bottom: var(--spacing-lg);">Send us a Message</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" placeholder="Your full name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" placeholder="your.email@example.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" placeholder="(555) 123-4567">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <select id="subject" required>
+                                <option value="">Select a subject</option>
+                                <option value="booking">Booking Issue</option>
+                                <option value="service">Service Quality</option>
+                                <option value="billing">Billing Question</option>
+                                <option value="feedback">Feedback</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" placeholder="Tell us how we can help..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+
+                <!-- Contact Information -->
+                <div>
+                    <h3 style="margin-bottom: var(--spacing-lg);">Get in Touch</h3>
+                    
+                    <div style="background: var(--light-color); padding: var(--spacing-lg); border-radius: 8px; margin-bottom: var(--spacing-lg);">
+                        <h5 style="color: var(--primary-color); margin-bottom: var(--spacing-md);">📞 Phone</h5>
+                        <p style="margin-bottom: var(--spacing-sm);">
+                            <strong>General Inquiries:</strong> 1-800-HOME-SVC
+                        </p>
+                        <p>
+                            <strong>Emergency Service:</strong> 1-800-EMERGENCY
+                        </p>
+                    </div>
+
+                    <div style="background: var(--light-color); padding: var(--spacing-lg); border-radius: 8px; margin-bottom: var(--spacing-lg);">
+                        <h5 style="color: var(--primary-color); margin-bottom: var(--spacing-md);">✉️ Email</h5>
+                        <p style="margin-bottom: var(--spacing-sm);">
+                            <strong>Support:</strong> support@homeservices.com
+                        </p>
+                        <p>
+                            <strong>Business:</strong> business@homeservices.com
+                        </p>
+                    </div>
+
+                    <div style="background: var(--light-color); padding: var(--spacing-lg); border-radius: 8px; margin-bottom: var(--spacing-lg);">
+                        <h5 style="color: var(--primary-color); margin-bottom: var(--spacing-md);">⏰ Business Hours</h5>
+                        <p style="margin-bottom: var(--spacing-sm);">
+                            <strong>Monday - Friday:</strong> 9:00 AM - 8:00 PM
+                        </p>
+                        <p style="margin-bottom: var(--spacing-sm);">
+                            <strong>Saturday:</strong> 9:00 AM - 5:00 PM
+                        </p>
+                        <p>
+                            <strong>Emergency:</strong> 24/7
+                        </p>
+                    </div>
+
+                    <div style="background: var(--light-color); padding: var(--spacing-lg); border-radius: 8px;">
+                        <h5 style="color: var(--primary-color); margin-bottom: var(--spacing-md);">📍 Office Address</h5>
+                        <p>Home Services Headquarters<br>
+                        123 Main Street<br>
+                        Plot No. 84, Lane No. 3,
+Venkateshwara Colony, Opposite Balaji Temple,
+Gachibowli,
+Hyderabad, Telangana — 500032</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Office Address & Map -->
+    <section style="background: var(--light-color); margin-top: var(--spacing-2xl);">
+        <div class="container">
+            <div class="section-title">
+                <h2>Visit Our Office</h2>
+            </div>
+            <div class="contact-grid" style="align-items: center;">
+                <div>
+                    <h4 style="margin-bottom: var(--spacing-md);">Headquarters Location</h4>
+                    <p style="margin-bottom: var(--spacing-md);">123 Main Street, Business District, CA 90001</p>
+                    
+                    <h5 style="color: var(--primary-color); margin-top: var(--spacing-lg); margin-bottom: var(--spacing-sm);">Directions</h5>
+                    <ul style="margin-bottom: var(--spacing-lg);">
+                        <li style="margin-bottom: var(--spacing-sm);">✓ Easily accessible by car with ample parking</li>
+                        <li style="margin-bottom: var(--spacing-sm);">✓ Just 2 blocks from public transportation</li>
+                        <li style="margin-bottom: var(--spacing-sm);">✓ Wheelchair accessible entrance</li>
+                        <li>✓ Located in business district with nearby cafes and restaurants</li>
+                    </ul>
+
+                    <button class="btn btn-primary">Get Directions</button>
+                </div>
+                <div>
+                    <div style="background: white; padding: var(--spacing-lg); border-radius: 8px; height: 300px; display: flex; align-items: center; justify-content: center;">
+                        <div style="text-align: center;">
+                            <p style="font-size: 3rem; margin-bottom: var(--spacing-md);">📍</p>
+                            <p style="color: #666;">Map view would be displayed here</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Snippet -->
+    <section>
+        <div class="container">
+            <div class="section-title">
+                <h2>Quick Help</h2>
+            </div>
+            <div style="max-width: 800px; margin: 0 auto;">
+                <div class="card" style="margin-bottom: var(--spacing-lg);">
+                    <div class="card-body" style="cursor: pointer;">
+                        <h5 style="margin: 0;">What's the best way to contact support?</h5>
+                    </div>
+                    <div class="card-body" style="display: none; border-top: 1px solid var(--border-color); padding-top: var(--spacing-lg);">
+                        <p>You can reach us via phone, email, or our live chat. For urgent issues, call our emergency line at 1-800-EMERGENCY.</p>
+                    </div>
+                </div>
+                <div class="card" style="margin-bottom: var(--spacing-lg);">
+                    <div class="card-body" style="cursor: pointer;">
+                        <h5 style="margin: 0;">How long does it take to respond?</h5>
+                    </div>
+                    <div class="card-body" style="display: none; border-top: 1px solid var(--border-color); padding-top: var(--spacing-lg);">
+                        <p>We typically respond to emails within 2-4 hours during business hours. Phone calls are usually answered within 1 minute.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-body" style="cursor: pointer;">
+                        <h5 style="margin: 0;">Can I schedule a visit?</h5>
+                    </div>
+                    <div class="card-body" style="display: none; border-top: 1px solid var(--border-color); padding-top: var(--spacing-lg);">
+                        <p>Yes, you can schedule an office visit by calling us at 1-800-HOME-SVC or emailing support@homeservices.com.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Media Links -->
+    <section style="background: var(--light-color);">
+        <div class="container" style="text-align: center;">
+            <h3 style="margin-bottom: var(--spacing-lg);">Follow Us on Social Media</h3>
+            <div style="display: flex; gap: var(--spacing-lg); justify-content: center; flex-wrap: wrap;">
+                <a href="#" style="display: inline-flex; align-items: center; justify-content: center; width: 60px; height: 60px; background: white; border-radius: 50%; color: var(--primary-color); font-size: 1.5rem; transition: var(--transition);" onmouseover="this.style.background='var(--primary-color)'; this.style.color='white';" onmouseout="this.style.background='white'; this.style.color='var(--primary-color)';">f</a>
+                <a href="#" style="display: inline-flex; align-items: center; justify-content: center; width: 60px; height: 60px; background: white; border-radius: 50%; color: var(--primary-color); font-size: 1.5rem; transition: var(--transition);" onmouseover="this.style.background='var(--primary-color)'; this.style.color='white';" onmouseout="this.style.background='white'; this.style.color='var(--primary-color)';">𝕏</a>
+                <a href="#" style="display: inline-flex; align-items: center; justify-content: center; width: 60px; height: 60px; background: white; border-radius: 50%; color: var(--primary-color); font-size: 1.5rem; transition: var(--transition);" onmouseover="this.style.background='var(--primary-color)'; this.style.color='white';" onmouseout="this.style.background='white'; this.style.color='var(--primary-color)';">📷</a>
+                <a href="#" style="display: inline-flex; align-items: center; justify-content: center; width: 60px; height: 60px; background: white; border-radius: 50%; color: var(--primary-color); font-size: 1.5rem; transition: var(--transition);" onmouseover="this.style.background='var(--primary-color)'; this.style.color='white';" onmouseout="this.style.background='white'; this.style.color='var(--primary-color)';">in</a>
+                <a href="#" style="display: inline-flex; align-items: center; justify-content: center; width: 60px; height: 60px; background: white; border-radius: 50%; color: var(--primary-color); font-size: 1.5rem; transition: var(--transition);" onmouseover="this.style.background='var(--primary-color)'; this.style.color='white';" onmouseout="this.style.background='white'; this.style.color='var(--primary-color)';">📺</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div>
+                <h4>About Us</h4>
+                <p>Home Services is your trusted platform for connecting with verified home service professionals.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <a href="services.html">Services</a>
+                <a href="providers.html">Providers</a>
+                <a href="pricing.html">Pricing</a>
+                <a href="blog.html">Blog</a>
+            </div>
+            <div>
+                <h4>Support</h4>
+                <a href="faq.html">FAQ</a>
+                <a href="contact.html">Contact</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+            </div>
+            <div>
+                <h4>Follow Us</h4>
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+                <a href="#">Instagram</a>
+                <a href="#">LinkedIn</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Home Services. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Chatbot -->
+    <div class="chatbot-container">
+        <button class="chatbot-button" title="Open Chat">💬</button>
+        <div class="chatbot-window">
+            <div class="chatbot-header">
+                <h5 style="margin: 0;">Chat Support</h5>
+                <button class="chatbot-close">✕</button>
+            </div>
+            <div class="chatbot-messages"></div>
+            <div class="chatbot-input-area">
+                <input type="text" class="chatbot-input" placeholder="Type your message...">
+                <button class="chatbot-send">➤</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="js/chatbot.js"></script>
+    <script>
+        // Contact form submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            if (validateForm('contactForm')) {
+                // Simulate form submission
+                const formData = {
+                    name: document.getElementById('name').value,
+                    email: document.getElementById('email').value,
+                    phone: document.getElementById('phone').value,
+                    subject: document.getElementById('subject').value,
+                    message: document.getElementById('message').value
+                };
+                
+                console.log('Form submitted:', formData);
+                
+                // Show success message
+                alert('Thank you for your message! We will get back to you within 24 hours.');
+                this.reset();
+            }
+        });
+
+        // FAQ expand/collapse
+        document.querySelectorAll('.card').forEach(card => {
+            const cardBody = card.querySelector('.card-body');
+            if (cardBody && cardBody.nextElementSibling && cardBody.style.cursor === 'pointer') {
+                cardBody.addEventListener('click', function() {
+                    const details = this.nextElementSibling;
+                    if (details && details.classList.contains('card-body')) {
+                        details.style.display = details.style.display === 'none' ? 'block' : 'none';
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
